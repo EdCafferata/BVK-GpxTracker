@@ -1,0 +1,1 @@
+Rastreador GPS para a Blocq van Kuffeler. Clima ao vivo, camadas OWM com legenda, precipitação e nível da água. Sem conta, sem assinatura.

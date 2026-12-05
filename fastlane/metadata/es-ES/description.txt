@@ -1,0 +1,51 @@
+Rastreador GPS creado para la regata Blocq van Kuffeler.
+
+Graba tu ruta en el iPhone y el Apple Watch. Sin cuenta, sin suscripción, sin complicaciones: navega y graba.
+
+Meteorología en directo
+• Dirección del viento, fuerza Beaufort y rachas en pantalla
+• Temperatura, sensación térmica y visibilidad
+• Presión atmosférica con tendencia al alza/baja
+• Altura y periodo de las olas
+• Nivel del agua del Markermeer vía Rijkswaterstaat (cm NAP, cada 10 minutos)
+
+Capas de OpenWeatherMap
+• Superpón un mapa meteorológico en directo sobre tu carta náutica
+• Elige entre: precipitación, nubes, viento, presión o temperatura
+• Se necesita una cuenta gratuita de OpenWeatherMap (en Ajustes)
+
+Mapa y navegación
+• Zoom según la velocidad: el mapa se ajusta automáticamente a tu velocidad
+• Modo rumbo arriba: el mapa gira según tu rumbo
+• Elige tu servidor de mapas: Apple Mapas, OpenStreetMap, OpenSeaMap o Apple Satélite
+• Caché de mapas sin conexión: explora tu zona de navegación con antelación, incluso sin internet
+
+GPS y grabación
+• Graba toda tu ruta como track GPX
+• Pausa y reanuda la grabación durante la navegación
+• Combina varias sesiones
+• Añade waypoints en tu posición actual o manteniendo pulsado el mapa
+• Edita, mueve o elimina waypoints
+
+Ahorro de batería
+• Precisión GPS inteligente según la velocidad: hasta un 80 % de ahorro fondeado
+• Modo cargador: siempre la máxima precisión cuando el teléfono está enchufado
+
+Seguridad
+• Opción «Continuar» en la pantalla de reinicio: ¿pulsaste reiniciar sin querer? Tu sesión sigue en marcha
+
+Compartir y exportar
+• Exporta tu archivo GPX por correo, AirDrop o cualquier otra app
+• Importa archivos GPX de otras apps de navegación
+
+Apple Watch
+• Graba tracks GPX de forma independiente en el Watch
+• Pausa, reanuda y guarda directamente desde tu muñeca
+• Muestra la intensidad de la señal GPS
+
+Privacidad
+• No requiere cuenta
+• Sin suscripción
+• Todos los datos GPS se quedan en tu dispositivo: no se comparte nada con terceros
+
+Disponible en 11 idiomas: neerlandés, inglés, alemán, español, francés, italiano, finés, portugués, ruso, ucraniano y chino.

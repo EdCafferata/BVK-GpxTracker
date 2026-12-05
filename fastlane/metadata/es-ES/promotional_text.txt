@@ -1,0 +1,1 @@
+Rastreador GPS para la Blocq van Kuffeler. Meteorología en directo, capas OWM con leyenda, precipitación y nivel del agua. Sin cuenta ni suscripción.

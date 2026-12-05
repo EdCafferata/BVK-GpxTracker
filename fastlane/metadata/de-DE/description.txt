@@ -1,0 +1,51 @@
+GPS-Tracker für die Segelveranstaltung Blocq van Kuffeler.
+
+Zeichne deine Route auf iPhone und Apple Watch auf. Kein Konto, kein Abo, kein Aufwand – einfach segeln und aufzeichnen.
+
+Live-Wetterinformationen
+• Windrichtung, Windstärke in Beaufort und Böen auf dem Bildschirm
+• Temperatur, gefühlte Temperatur und Sichtweite
+• Luftdruck mit steigendem/fallendem Trend
+• Wellenhöhe und Wellenperiode
+• Wasserstand des Markermeers über Rijkswaterstaat (cm NAP, alle 10 Minuten)
+
+OpenWeatherMap-Ebenen
+• Live-Wetterkarte über deiner Seekarte
+• Wähle aus: Niederschlag, Wolken, Wind, Luftdruck oder Temperatur
+• Kostenloses OpenWeatherMap-Konto erforderlich (über Einstellungen)
+
+Karte & Navigation
+• Geschwindigkeitsabhängiger Zoom – die Karte passt sich automatisch deiner Geschwindigkeit an
+• Kurs-oben-Modus – die Karte dreht sich mit deinem Kurs
+• Wähle deinen Kartenserver: Apple Karten, OpenStreetMap, OpenSeaMap oder Apple Satellit
+• Offline-Kartencache – sieh dir dein Segelrevier vorab an, auch ohne Internet
+
+GPS & Aufzeichnung
+• Zeichne deine komplette Segelroute als GPX-Track auf
+• Aufzeichnung unterwegs pausieren und fortsetzen
+• Mehrere Sitzungen zusammenführen
+• Wegpunkte an deiner aktuellen Position oder per langem Druck auf die Karte hinzufügen
+• Wegpunkte bearbeiten, verschieben oder löschen
+
+Akku sparen
+• Intelligente GPS-Genauigkeit je nach Geschwindigkeit – bis zu 80 % Ersparnis vor Anker
+• Lademodus: immer maximale Genauigkeit, wenn das Telefon angeschlossen ist
+
+Sicherheit
+• Option „Weiter“ im Zurücksetzen-Bildschirm – versehentlich auf Zurücksetzen getippt? Deine Sitzung läuft weiter
+
+Teilen & Export
+• Exportiere deine GPX-Datei per E-Mail, AirDrop oder jede andere App
+• Importiere vorhandene GPX-Dateien aus anderen Navigations-Apps
+
+Apple Watch
+• GPX-Tracks unabhängig auf der Watch aufzeichnen
+• Pausieren, fortsetzen und speichern direkt am Handgelenk
+• Anzeige der GPS-Signalstärke
+
+Datenschutz
+• Kein Konto erforderlich
+• Kein Abo
+• Alle GPS-Daten bleiben auf deinem Gerät – nichts wird mit Dritten geteilt
+
+Verfügbar in 11 Sprachen: Niederländisch, Englisch, Deutsch, Spanisch, Französisch, Italienisch, Finnisch, Portugiesisch, Russisch, Ukrainisch und Chinesisch.

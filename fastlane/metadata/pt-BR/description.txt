@@ -1,0 +1,51 @@
+Rastreador GPS feito para a regata Blocq van Kuffeler.
+
+Grave sua rota no iPhone e no Apple Watch. Sem conta, sem assinatura, sem complicação: é só velejar e gravar.
+
+Clima ao vivo
+• Direção do vento, força Beaufort e rajadas na tela
+• Temperatura, sensação térmica e visibilidade
+• Pressão atmosférica com tendência de alta/baixa
+• Altura e período das ondas
+• Nível da água do Markermeer via Rijkswaterstaat (cm NAP, a cada 10 minutos)
+
+Camadas do OpenWeatherMap
+• Sobreponha um mapa do tempo ao vivo à sua carta náutica
+• Escolha entre: precipitação, nuvens, vento, pressão ou temperatura
+• É necessária uma conta gratuita do OpenWeatherMap (em Ajustes)
+
+Mapa e navegação
+• Zoom pela velocidade: o mapa se ajusta automaticamente à sua velocidade
+• Modo rumo para cima: o mapa gira conforme o seu rumo
+• Escolha o servidor de mapas: Apple Mapas, OpenStreetMap, OpenSeaMap ou Apple Satélite
+• Cache de mapas offline: veja sua área de navegação com antecedência, mesmo sem internet
+
+GPS e gravação
+• Grave toda a sua rota como trilha GPX
+• Pause e retome a gravação durante a navegação
+• Junte várias sessões
+• Adicione waypoints na sua posição atual ou tocando e segurando no mapa
+• Edite, mova ou exclua waypoints
+
+Economia de bateria
+• Precisão de GPS inteligente conforme a velocidade: até 80% de economia ancorado
+• Modo carregador: sempre a precisão máxima quando o telefone está conectado
+
+Segurança
+• Opção "Continuar" na tela de redefinição: tocou em redefinir sem querer? Sua sessão continua
+
+Compartilhar e exportar
+• Exporte seu arquivo GPX por e-mail, AirDrop ou qualquer outro app
+• Importe arquivos GPX de outros apps de navegação
+
+Apple Watch
+• Grave trilhas GPX de forma independente no Watch
+• Pause, retome e salve direto do pulso
+• Exibição da intensidade do sinal GPS
+
+Privacidade
+• Nenhuma conta necessária
+• Sem assinatura
+• Todos os dados de GPS ficam no seu dispositivo: nada é compartilhado com terceiros
+
+Disponível em 11 idiomas: holandês, inglês, alemão, espanhol, francês, italiano, finlandês, português, russo, ucraniano e chinês.

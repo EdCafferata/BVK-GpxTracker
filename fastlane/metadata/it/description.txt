@@ -1,0 +1,51 @@
+Tracker GPS creato per la regata Blocq van Kuffeler.
+
+Registra la tua rotta su iPhone e Apple Watch. Niente account, niente abbonamento, niente complicazioni: naviga e registra.
+
+Meteo in tempo reale
+• Direzione del vento, forza Beaufort e raffiche sullo schermo
+• Temperatura, temperatura percepita e visibilità
+• Pressione atmosferica con tendenza in aumento/diminuzione
+• Altezza e periodo delle onde
+• Livello dell'acqua del Markermeer tramite Rijkswaterstaat (cm NAP, ogni 10 minuti)
+
+Livelli OpenWeatherMap
+• Sovrapponi una mappa meteo in tempo reale alla tua carta nautica
+• Scegli tra: precipitazioni, nuvole, vento, pressione o temperatura
+• Serve un account OpenWeatherMap gratuito (da Impostazioni)
+
+Mappa e navigazione
+• Zoom in base alla velocità: la mappa si adatta automaticamente alla tua velocità
+• Modalità rotta in alto: la mappa ruota secondo la tua rotta
+• Scegli il server delle mappe: Apple Mappe, OpenStreetMap, OpenSeaMap o Apple Satellite
+• Cache delle mappe offline: esplora in anticipo la tua zona di navigazione, anche senza internet
+
+GPS e registrazione
+• Registra l'intero percorso come traccia GPX
+• Metti in pausa e riprendi la registrazione durante la navigazione
+• Unisci più sessioni
+• Aggiungi waypoint nella posizione attuale o tenendo premuto sulla mappa
+• Modifica, sposta o elimina waypoint
+
+Risparmio batteria
+• Precisione GPS intelligente in base alla velocità: fino all'80% di risparmio all'ancora
+• Modalità caricatore: sempre la massima precisione quando il telefono è collegato
+
+Sicurezza
+• Opzione «Continua» nella schermata di reset: hai toccato reset per sbaglio? La sessione continua
+
+Condivisione ed esportazione
+• Esporta il file GPX via e-mail, AirDrop o qualsiasi altra app
+• Importa file GPX esistenti da altre app di navigazione
+
+Apple Watch
+• Registra tracce GPX in modo indipendente sul Watch
+• Pausa, ripresa e salvataggio direttamente dal polso
+• Visualizzazione della potenza del segnale GPS
+
+Privacy
+• Nessun account richiesto
+• Nessun abbonamento
+• Tutti i dati GPS restano sul tuo dispositivo: nulla viene condiviso con terzi
+
+Disponibile in 11 lingue: olandese, inglese, tedesco, spagnolo, francese, italiano, finlandese, portoghese, russo, ucraino e cinese.

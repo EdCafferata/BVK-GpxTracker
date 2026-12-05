@@ -1,0 +1,1 @@
+voile,traceur gps,régate,markermeer,ijsselmeer,gpx,bateau,yacht,carte marine,vent,niveau eau
