@@ -1,6 +1,6 @@
 # BVK GPX Tracker 🚤
 
-🔒 Laatste security check: 2026-12-05 21:01 CET
+🔒 Laatste security check: 2026-12-06 21:01 CET
 
 [![Available on the App Store](https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg)](https://apps.apple.com/nl/app/bvk-gpx-tracker/id6770708440)
 ![Versie](https://img.shields.io/badge/versie-2.3.0-blue)
