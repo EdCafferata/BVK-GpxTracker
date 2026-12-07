@@ -1,1 +1,1 @@
-zeilen,gps tracker,regatta,markermeer,ijsselmeer,gpx,boot,jacht,zeekaart,wind,waterstand,route
+zeilen,gps,regatta,markermeer,ijsselmeer,gpx,boot,jacht,zeekaart,wind,waterstand,route,knopen
