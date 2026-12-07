@@ -1,1 +1,1 @@
-segeln,gps tracker,regatta,markermeer,ijsselmeer,gpx,boot,yacht,seekarte,wind,wasserstand
+segeln,gps,regatta,markermeer,ijsselmeer,gpx,boot,yacht,seekarte,wind,wasserstand,knoten

@@ -1,1 +1,1 @@
-sailing,gps tracker,regatta,markermeer,ijsselmeer,gpx,boat,yacht,nautical chart,wind,water level
+sailing,gps,regatta,markermeer,ijsselmeer,gpx,boat,yacht,nautical chart,wind,water level,knots

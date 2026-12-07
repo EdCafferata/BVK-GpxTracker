@@ -1,1 +1,1 @@
-vela,tracker gps,regata,markermeer,ijsselmeer,gpx,barca,yacht,carta nautica,vento,livello acqua
+vela,gps,regata,markermeer,ijsselmeer,gpx,barca,yacht,carta nautica,vento,livello acqua,nodi
