@@ -4,7 +4,7 @@
 
 [![Available on the App Store](https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg)](https://apps.apple.com/nl/app/bvk-gpx-tracker/id6770708440)
 ![Versie](https://img.shields.io/badge/versie-2.3.0-blue)
-![Platform](https://img.shields.io/badge/platform-iOS%2012%2B%20%7C%20watchOS-lightgrey)
+![Platform](https://img.shields.io/badge/platform-iOS%2015%2B%20%7C%20watchOS-lightgrey)
 ![App Store](https://img.shields.io/badge/App%20Store-live%20🟢-brightgreen)
 
 GPS tracker voor iPhone en Apple Watch. Speciaal gebouwd voor **BVK — de Blocq van Kuffeler**. Registreer je vaarroute, voeg waypoints toe en deel je GPX-sporen via e-mail of AirDrop.
@@ -91,13 +91,13 @@ open OpenBVKTracker.xcodeproj
 
 ## Technische details
 
-- **Platform:** iOS 12+ / watchOS
+- **Platform:** iOS 15+ / watchOS
 - **Taal:** Swift / UIKit / WatchKit
 - **Kaartcaching:** MapCache package
 - **Weer:** [Open-Meteo](https://open-meteo.com) — gratis, geen API key nodig
 - **Waterstand:** Rijkswaterstaat DDAPI — meetpunt Almere Hollandse Brug (Markermeer)
 - **OWM kaartlagen:** [OpenWeatherMap](https://openweathermap.org) — gratis account vereist
-- **Privacy:** alle GPS-data blijft op het apparaat of in iCloud als je het daar zelf plaatst — niets wordt gedeeld met derden
+- **Privacy:** je GPX-bestanden blijven op het apparaat, of in iCloud als je ze daar zelf plaatst. Voor weer en golven stuurt de app je locatie naar Open-Meteo (zonder GPS een vaste plek), en kaartbeelden komen van de gekozen kaartserver. Zet je live meevaren aan, dan gaat je positie naar alltrexx.live en is die daar openbaar te zien; dit staat standaard uit
 
 ---
 
